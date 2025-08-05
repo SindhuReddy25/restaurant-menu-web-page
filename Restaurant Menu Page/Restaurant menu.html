@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Delicious Restaurant Menu</h1>
+
+    <div class="buttons">
+      <button onclick="filterMenu('all')">All</button>
+      <button onclick="filterMenu('starter')">Starters</button>
+      <button onclick="filterMenu('main')">Main Course</button>
+      <button onclick="filterMenu('dessert')">Desserts</button>
+    </div>
+
+    <div class="menu" id="menu">
+      <div class="item starter">
+        <h3>Tomato Soup</h3>
+        <p>Classic soup with fresh tomatoes and herbs</p>
+        <span>₹120</span>
+      </div>
+
+      <div class="item main">
+        <h3>Paneer Butter Masala</h3>
+        <p>Paneer cubes in creamy tomato gravy</p>
+        <span>₹250</span>
+      </div>
+
+      <div class="item dessert">
+        <h3>Gulab Jamun</h3>
+        <p>Soft milk dumplings soaked in sugar syrup</p>
+        <span>₹90</span>
+      </div>
+
+      <div class="item main">
+        <h3>Veg Biryani</h3>
+        <p>Spicy rice with vegetables and raita</p>
+        <span>₹220</span>
+      </div>
+
+      <div class="item starter">
+        <h3>Spring Rolls</h3>
+        <p>Crispy rolls stuffed with veggies</p>
+        <span>₹150</span>
+      </div>
+
+      <div class="item dessert">
+        <h3>Chocolate Brownie</h3>
+        <p>Warm chocolate brownie with ice cream</p>
+        <span>₹120</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
